@@ -1,0 +1,46 @@
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Test output
+playwright-report/
+test-results/
+
+# Temporary files
+tmp/
+temp/
+
+# Database and backup files
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.backup
+backups/
