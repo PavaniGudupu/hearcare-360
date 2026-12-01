@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Menu } from 'lucide-react';
-
 import Sidebar from './components/layout/Sidebar';
+import DashboardPage from './features/dashboard/pages/DashboardPage';
 import './App.css';
 
 function App() {
@@ -31,8 +31,14 @@ function App() {
         </header>
 
         <div className="page-content">
-          <h1>{activePage}</h1>
-          <p>Welcome to HearCare 360</p>
+          {activePage === 'Dashboard' ? (
+            <DashboardPage onNavigate={setActivePage} />
+          ) : (
+            <>
+              <h1>{activePage}</h1>
+              <p>This section is under development.</p>
+            </>
+          )}
         </div>
       </main>
     </div>

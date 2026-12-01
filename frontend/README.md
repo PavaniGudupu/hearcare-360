@@ -77,7 +77,35 @@ src/
 
 ## Project Status
 
-Frontend foundation in progress.
+### Completed
+- Frontend project foundation
+- Responsive application layout and sidebar navigation
+- Receptionist dashboard UI prototype
+- Dashboard summary cards
+- Appointment overview using demo data
+- Patient queue using demo data
+- Recent activity using demo data
+- Quick-action navigation to unfinished sections
+
+### In Progress
+- Patient management
+- Appointment management
+- Billing and invoices
+- AI assistant
+
+### Not Yet Implemented
+- Backend APIs
+- PostgreSQL database integration
+- Authentication and role-based access
+- Persistent application data
+- Production AI integration
+
+## Demo Data and Privacy
+
+- Dashboard information currently comes from local mock data.
+- Patient names and appointment records are fictional demonstration data.
+- Do not enter real patient information or credentials.
+- Do not use this prototype as a production clinic system.
 
 ## Important
 
